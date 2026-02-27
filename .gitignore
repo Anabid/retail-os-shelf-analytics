@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+*.egg-info/
+
+# YOLO weights (large)
+*.pt
+
+# Dataset (not needed in repo, link to Roboflow)
+dataset/train/
+dataset/valid/
+dataset/test/
+dataset/*.cache
+
+# Training outputs (add selectively)
+runs/
+
+# System
+.DS_Store
+*.log
+train_log.txt

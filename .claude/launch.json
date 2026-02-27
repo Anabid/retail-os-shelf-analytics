@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "jupyter-notebook",
+      "runtimeExecutable": "/Users/abidabrar/Downloads/im/venv/bin/jupyter",
+      "runtimeArgs": ["notebook", "--no-browser", "--port=8888", "--notebook-dir=/Users/abidabrar/Downloads/im"],
+      "port": 8888
+    }
+  ]
+}

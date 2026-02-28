@@ -20,3 +20,18 @@ runs/
 .DS_Store
 *.log
 train_log.txt
+.Rhistory
+
+# Zip archives & raw result folders (analytics/ is the clean deliverable)
+*.zip
+retail_os_results/
+retail_os_results_v2/
+
+# Claude internal
+.claude/
+
+# Instruction PDFs (assignment material)
+instruction/
+
+# Old v1 Colab notebook (superseded by v2)
+retail_os_colab.ipynb
